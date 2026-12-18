@@ -2,7 +2,7 @@
 
 ## A Collection of Creative Designs, Project Banners & Digital Graphics
 
-A creative collection of visual designs crafted using **Figma**, showcasing project thumbnails, promotional banners, personal branding and graphic design experiments. Each design focuses on visual storytelling, typography, colour harmony and creative presentation.
+A creative collection of visual designs crafted using **Figma**, showcasing project thumbnails, promotional banners, personal branding and graphic design experiments.
 
 <p align="center">
   <img src="https://img.shields.io/badge/FIGMA-Design-purple?style=for-the-badge&logo=figma&logoColor=white" />
@@ -16,31 +16,31 @@ A creative collection of visual designs crafted using **Figma**, showcasing proj
 
 ### 1. 🤖 Prompt Craft AI
 
-AI image generation project banner featuring creative illustrations, technology elements and visual branding.
+AI image generation project banner featuring creative illustrations and technology elements.
 
 ![Prompt Craft AI](prompt%20craft%20thumbnail.jpg)
 
-🔗 **Figma Design:** [View Design](PASTE_PROMPT_CRAFT_FIGMA_LINK)
+🔗 **Figma Design:** [View Design](https://www.figma.com/design/DJxL9M0GrL30b8b1Y2dYUU/Untitled?node-id=1-2&t=A2cEbqcFPta6MYTg-1)
 
 ---
 
 ### 2. ☕ Café – Coffee Ordering App
 
-Coffee-inspired promotional design featuring warm colours, coffee elements and an inviting visual presentation.
+Coffee-inspired promotional design featuring warm colours and an inviting visual presentation.
 
 ![Cafe Design](cafe%20thumbnail.jpg)
 
-🔗 **Figma Prototype:** [Explore Design](PASTE_CAFE_FIGMA_LINK)
+🔗 **Figma Prototype:** [Explore Interactive Design](https://www.figma.com/proto/INnlZUeT9pz1nZQb2s9OU2/cafe?node-id=1-2&t=A2cEbqcFPta6MYTg-1)
 
 ---
 
 ### 3. 🔐 HealthChain
 
-Healthcare blockchain project banner representing secure digital healthcare management and blockchain technology.
+Healthcare blockchain project banner representing secure digital healthcare management.
 
 ![HealthChain](healthchain%20thumbnail.png)
 
-🔗 **Figma Design:** [View Design](PASTE_HEALTHCHAIN_FIGMA_LINK)
+🔗 **Figma Design:** [View Design](https://www.figma.com/design/DJxL9M0GrL30b8b1Y2dYUU/Untitled?node-id=26-11&t=A2cEbqcFPta6MYTg-1)
 
 ---
 
@@ -48,37 +48,37 @@ Healthcare blockchain project banner representing secure digital healthcare mana
 
 Project banner designed for a volunteer management platform with a clean layout and friendly visual elements.
 
-**Figma Design:** [View Design](PASTE_VOLUNTEER_FIGMA_LINK)
+🔗 **Figma Design:** [View Design](https://www.figma.com/design/DJxL9M0GrL30b8b1Y2dYUU/Untitled?node-id=62-102&t=A2cEbqcFPta6MYTg-1)
 
 ---
 
 ### 5. ✍️ TextGen AI
 
-AI-powered text generation project banner featuring creative typography and AI-inspired visual elements.
+AI-powered text generation project banner featuring creative typography and AI-inspired visuals.
 
 ![TextGen AI](textgen%20thumbnail.png)
 
-🔗 **Figma Design:** [View Design](PASTE_TEXTGEN_FIGMA_LINK)
+🔗 **Figma Design:** [View Design](https://www.figma.com/design/DJxL9M0GrL30b8b1Y2dYUU/Untitled?node-id=53-45&t=A2cEbqcFPta6MYTg-1)
 
 ---
 
 ### 6. 💰 Expense Tracker
 
-Creative project banner for a personal expense tracking application, featuring finance-inspired illustrations and pastel colours.
+Creative project banner for a personal expense tracking application featuring finance-inspired illustrations.
 
 ![Expense Tracker](expense%20tracker%20thumbnail.png)
 
-🔗 **Figma Design:** [View Design](PASTE_EXPENSE_FIGMA_LINK)
+🔗 **Figma Design:** [View Design](https://www.figma.com/design/DJxL9M0GrL30b8b1Y2dYUU/Untitled?node-id=32-14&t=A2cEbqcFPta6MYTg-1)
 
 ---
 
 ### 7. 💼 Personal Branding – LinkedIn Cover
 
-A professional personal branding cover designed with a minimal layout, balanced typography and a modern visual identity.
+A professional personal branding cover designed with a minimal layout and modern visual identity.
 
 ![LinkedIn Cover](linkedin%20coverpage.png)
 
-🔗 **Figma Design:** [View Design](PASTE_COVERPAGE_FIGMA_LINK)
+🔗 **Figma Design:** [View Design](https://www.figma.com/design/DJxL9M0GrL30b8b1Y2dYUU/Untitled?node-id=38-79&t=A2cEbqcFPta6MYTg-1)
 
 ---
 
