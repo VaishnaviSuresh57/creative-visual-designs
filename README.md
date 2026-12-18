@@ -36,8 +36,7 @@ A minimal and professional cover design created for personal branding.
 ### 2. Volunteer Management
 A project thumbnail designed for a volunteer management system.
 
-![Volunteer Management](volunteer%20management%20thumbnail.png)
-🔗 Figma Design Link – To be added
+![Volunteer Management](volunteer%20system%20thumbnail.png)
 
 ---
 
