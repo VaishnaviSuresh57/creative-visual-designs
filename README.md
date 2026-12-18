@@ -1,31 +1,28 @@
 # 🎨 Creative Visual Design Collection
 
-## A Creative Showcase of Graphic Design & Visual Branding
+## Explore My Designs — A Creative Showcase of Visual Design & Branding
 
-A collection of project cover pages, thumbnails, promotional graphics, and personal branding designs created using **Figma**. Each design explores different colour palettes, typography, layouts, and visual concepts.
+A collection of creative project thumbnails, cover pages, promotional graphics, and personal branding designs created using **Figma**.
 
 ![Figma](https://img.shields.io/badge/FIGMA-Design-purple?style=for-the-badge&logo=figma)
 ![Graphic Design](https://img.shields.io/badge/GRAPHIC-Design-red?style=for-the-badge)
 ![Visual Branding](https://img.shields.io/badge/VISUAL-Branding-blue?style=for-the-badge)
-![Creative](https://img.shields.io/badge/CREATIVE-Design-green?style=for-the-badge)
 
 ---
 
-## ✨ Features
+## 🌍 Explore My Designs
 
-- 🎨 **Project Cover Designs:** Custom covers and thumbnails for personal projects.
-- 🖌️ **Visual Branding:** Creative promotional graphics and visual identities.
-- 💼 **Personal Branding:** Professional LinkedIn cover design.
-- 🌈 **Colour Exploration:** Different colour palettes and combinations.
-- 🔤 **Typography:** Creative use of fonts and visual hierarchy.
-- 📐 **Visual Composition:** Focus on alignment, spacing, and layout.
+![Explore My Designs](explore%20my%20designs.jpg)
+
+🔗 [View Explore My Designs on Figma](https://www.figma.com/design/jIHmiZSi0mWXAhFPe97uc0/explore-my-designs?node-id=0-1&t=Ay3M0V4tVbza8nBT-1)
 
 ---
 
-## 🖼️ Design Gallery
+## ✨ Design Gallery
 
 ### 1. LinkedIn Cover Page
-A minimal and professional cover design created for personal branding.
+
+A minimal and professional cover design for personal branding.
 
 ![LinkedIn Cover](linkedin%20coverpage.png)
 
@@ -34,13 +31,17 @@ A minimal and professional cover design created for personal branding.
 ---
 
 ### 2. Volunteer Management
-A project thumbnail designed for a volunteer management system.
+
+A promotional thumbnail for a volunteer management system.
 
 ![Volunteer Management](volunteer%20system%20thumbnail.png)
+
+🔗 Figma Design Link – To be added
 
 ---
 
 ### 3. HealthChain
+
 A visual cover design for a blockchain-based secure healthcare management system.
 
 ![HealthChain](healthchain%20thumbnail.png)
@@ -50,6 +51,7 @@ A visual cover design for a blockchain-based secure healthcare management system
 ---
 
 ### 4. Smart Expense Tracker
+
 A promotional thumbnail for a personal expense management application.
 
 ![Smart Expense Tracker](expense%20tracker%20thumbnail.png)
@@ -59,6 +61,7 @@ A promotional thumbnail for a personal expense management application.
 ---
 
 ### 5. TextGen AI
+
 A creative project thumbnail for an AI-powered text generation application.
 
 ![TextGen AI](textgen%20thumbnail.png)
@@ -68,6 +71,7 @@ A creative project thumbnail for an AI-powered text generation application.
 ---
 
 ### 6. Prompt Craft AI
+
 An AI-themed project thumbnail with a creative visual concept.
 
 ![Prompt Craft AI](prompt%20craft%20thumbnail.jpg)
@@ -77,13 +81,14 @@ An AI-themed project thumbnail with a creative visual concept.
 ---
 
 ### 7. Café – Coffee Ordering App
-A warm, coffee-inspired visual design created for a mobile coffee ordering application.
+
+A warm, coffee-inspired visual design for a mobile coffee ordering application.
 
 ![Café Thumbnail](cafe%20thumbnail.jpg)
 
 🔗 [View Figma Design](https://www.figma.com/design/Wf619LLiwwAMSBGZKDc9O4/cafe-thumbnail?node-id=1-2&t=Pgf9IaR0YbKktk8s-1)
 
-☕ [Explore Interactive App Prototype](https://www.figma.com/proto/INnlZUeT9pz1nZQb2s9OU2/cafe?node-id=1-2&t=A2cEbqcFPta6MYTg-1)
+☕ [Explore Interactive Café App Prototype](https://www.figma.com/proto/INnlZUeT9pz1nZQb2s9OU2/cafe?node-id=1-2&t=A2cEbqcFPta6MYTg-1)
 
 ---
 
@@ -96,12 +101,13 @@ A warm, coffee-inspired visual design created for a mobile coffee ordering appli
 - Colour Theory
 - Visual Communication
 - Layout & Composition
+- Creative Branding
 
 ---
 
 ## 🌱 About This Collection
 
-This repository represents my creative exploration beyond coding. I enjoy transforming ideas into visual experiences through thoughtful design, colour, typography, and layout.
+This repository showcases my creative exploration beyond coding. I enjoy transforming ideas into visual experiences through thoughtful design, colour, typography, and layout.
 
 **More creative experiments coming soon!** ✨
 
