@@ -2,7 +2,7 @@
 
 ## A Creative Showcase of Graphic Design & Visual Branding
 
-A collection of visual designs, project thumbnails, promotional graphics, and personal branding creations designed using **Figma**. Each design explores different colour palettes, typography styles, layouts, and visual concepts.
+A collection of project cover pages, thumbnails, promotional graphics, and personal branding designs created using **Figma**. Each design explores different colour palettes, typography, layouts, and visual concepts.
 
 ![Figma](https://img.shields.io/badge/FIGMA-Design-purple?style=for-the-badge&logo=figma)
 ![Graphic Design](https://img.shields.io/badge/GRAPHIC-Design-red?style=for-the-badge)
@@ -13,19 +13,64 @@ A collection of visual designs, project thumbnails, promotional graphics, and pe
 
 ## ✨ Features
 
-- 🎨 **Creative Thumbnails:** Custom-designed thumbnails for different projects.
-- 🖌️ **Visual Branding:** Unique visual identities and promotional graphics.
+- 🎨 **Project Cover Designs:** Custom covers and thumbnails for personal projects.
+- 🖌️ **Visual Branding:** Creative promotional graphics and visual identities.
 - 💼 **Personal Branding:** Professional LinkedIn cover design.
-- 🌈 **Colour Exploration:** Different colour palettes and design combinations.
-- 🔤 **Typography:** Experimenting with fonts, text hierarchy, and layouts.
-- 📐 **Visual Composition:** Focus on alignment, spacing, and design consistency.
+- 🌈 **Colour Exploration:** Different colour palettes and combinations.
+- 🔤 **Typography:** Creative use of fonts and visual hierarchy.
+- 📐 **Visual Composition:** Focus on alignment, spacing, and layout.
 
 ---
 
 ## 🖼️ Design Gallery
 
-### 1. Prompt Craft AI
-An AI-themed promotional thumbnail with a creative visual concept.
+### 1. LinkedIn Cover Page
+A minimal and professional cover design created for personal branding.
+
+![LinkedIn Cover](linkedin%20coverpage.png)
+
+🔗 [View Figma Design](https://www.figma.com/design/witt7BSsVIVrVTQclt9sIF/linkedin-coverpage?node-id=0-1&t=dJlvGfwKB5UUYsYu-1)
+
+---
+
+### 2. Volunteer Management
+A project thumbnail designed for a volunteer management system.
+
+![Volunteer Management](volunteer%20thumbnail.png)
+
+🔗 Figma Design Link – To be added
+
+---
+
+### 3. HealthChain
+A visual cover design for a blockchain-based secure healthcare management system.
+
+![HealthChain](healthchain%20thumbnail.png)
+
+🔗 [View Figma Design](https://www.figma.com/design/GooSKGZayZKfkJj5OATHUB/healthchain-thumbnail?node-id=0-1&t=wCU9egDYiRAxLTOM-1)
+
+---
+
+### 4. Smart Expense Tracker
+A promotional thumbnail for a personal expense management application.
+
+![Smart Expense Tracker](expense%20tracker%20thumbnail.png)
+
+🔗 [View Figma Design](https://www.figma.com/design/7NmNbRyBpJ5j7au6pK6eSG/expense-tracker-thumbnail?node-id=0-1&t=9kXXSgEwlI9X8q4x-1)
+
+---
+
+### 5. TextGen AI
+A creative project thumbnail for an AI-powered text generation application.
+
+![TextGen AI](textgen%20thumbnail.png)
+
+🔗 [View Figma Design](https://www.figma.com/design/rvORwesPUKUhQdVFIJuM9y/textgen-thumbnail?node-id=0-1&t=9EkL4PDoKcq8rNET-1)
+
+---
+
+### 6. Prompt Craft AI
+An AI-themed project thumbnail with a creative visual concept.
 
 ![Prompt Craft AI](prompt%20craft%20thumbnail.jpg)
 
@@ -33,8 +78,8 @@ An AI-themed promotional thumbnail with a creative visual concept.
 
 ---
 
-### 2. Café – Coffee Ordering App
-A coffee-inspired visual design created for a mobile coffee ordering application.
+### 7. Café – Coffee Ordering App
+A warm, coffee-inspired visual design created for a mobile coffee ordering application.
 
 ![Café Thumbnail](cafe%20thumbnail.jpg)
 
@@ -44,43 +89,7 @@ A coffee-inspired visual design created for a mobile coffee ordering application
 
 ---
 
-### 3. LinkedIn Cover Design
-A minimal and professional cover design for personal branding.
-
-![LinkedIn Cover](linkedin%20coverpage.png)
-
-🔗 [View Figma Design](https://www.figma.com/design/witt7BSsVIVrVTQclt9sIF/linkedin-coverpage?node-id=0-1&t=dJlvGfwKB5UUYsYu-1)
-
----
-
-### 4. TextGen AI
-A creative project thumbnail for an AI-powered text generation application.
-
-![TextGen AI](textgen%20thumbnail.png)
-
-🔗 [View Figma Design](https://www.figma.com/design/rvORwesPUKUhQdVFIJuM9y/textgen-thumbnail?node-id=0-1&t=9EkL4PDoKcq8rNET-1)
-
----
-
-### 5. HealthChain
-A project thumbnail for a blockchain-based secure healthcare management system.
-
-![HealthChain](healthchain%20thumbnail.png)
-
-🔗 [View Figma Design](https://www.figma.com/design/GooSKGZayZKfkJj5OATHUB/healthchain-thumbnail?node-id=0-1&t=wCU9egDYiRAxLTOM-1)
-
----
-
-### 6. Expense Tracker
-A promotional visual design for a personal expense management application.
-
-![Expense Tracker](expense%20tracker%20thumbnail.png)
-
-🔗 [View Figma Design](https://www.figma.com/design/7NmNbRyBpJ5j7au6pK6eSG/expense-tracker-thumbnail?node-id=0-1&t=9kXXSgEwlI9X8q4x-1)
-
----
-
-## 🛠️ Tools & Technologies
+## 🛠️ Tools & Design Skills
 
 - Figma
 - Graphic Design
